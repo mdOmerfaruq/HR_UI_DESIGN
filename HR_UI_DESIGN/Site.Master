@@ -6,53 +6,163 @@
 <html lang="en">
 <head runat="server">
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>HR Management System</title>
+    <link href="~/Content/Site.css" rel="stylesheet" />
 
-    <!-- Bootstrap 5 CSS -->
+    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
 </head>
 
 <body>
-    <form runat="server">
+<form runat="server">
 
-        <!-- Top Navbar -->
-        <nav class="navbar navbar-dark bg-dark px-3">
-            <span class="navbar-brand fw-semibold">🏢 HR Management System</span>
-        </nav>
+    <!-- ===== TOP HEADER ===== -->
+   <!-- ===== TOP INFO BAR ===== -->
+<div class="border-bottom">
+    <div class="container-fluid py-2">
+        <div class="d-flex justify-content-between align-items-center">
 
-        <div class="container-fluid">
-            <div class="row">
-
-                <!-- Sidebar -->
-                <aside class="col-md-2 bg-light min-vh-100 p-3 border-end">
-                    <ul class="nav flex-column gap-2">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" href="Default.aspx">
-                                Dashboard
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" href="AcademicInformation.aspx">
-                                Academic Information
-                            </a>
-                        </li>
-                    </ul>
-                </aside>
-
-                <!-- Page Content -->
-                <main class="col-md-10 p-4">
-                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
-                </main>
-
+            <!-- LEFT: LOGO -->
+            <div class="d-flex align-items-center gap-2">
+                <img src="Images/uiu_logo.png" alt="UIU" height="60">
+                <div>
+                    <div class="fw-bold">United International University</div>
+                    <small class="text-muted fst-italic">QUEST FOR EXCELLENCE</small>
+                </div>
             </div>
+
+            <!-- RIGHT: SEMESTER INFO + LOGOUT -->
+            <div class="text-end">
+                <div class="small text-success fw-semibold">
+                    Current → <span class="text-danger">253 - Fall 2025 (Semester)</span>,
+                    <span class="text-danger">253 - Fall 2025 (Trimester)</span>
+                </div>
+                <div class="small text-success fw-semibold">
+                    Registration → <span class="text-danger">261 - Spring 2026 (Semester)</span>,
+                    <span class="text-danger">261 - Spring 2026 (Trimester)</span>
+                </div>
+                <a href="#" class="btn btn-sm text-white mt-1"
+                   style="background-color:#f36f21;">
+                    Logout
+                </a>
+            </div>
+
         </div>
+    </div>
+</div>
 
-    </form>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- ===== MAIN NAVBAR ===== -->
+ <nav class="navbar navbar-expand-lg navbar-dark sticky-top uiu-navbar"
+     style="background-color:#f68b1f;">
+    <div class="container-fluid">
+
+        <!-- Toggle button (mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#uiNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LEFT-ALIGNED NAVBAR -->
+        <div class="collapse navbar-collapse" id="uiNavbar">
+            <ul class="navbar-nav gap-lg-3">
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="Default.aspx">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="Default.aspx">IQAC</a>
+                </li>
+                <li class="nav-item">
+                      <a class="nav-link fw-semibold" href="Default.aspx">OBE</a>
+                </li>
+                 <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="Default.aspx">Employee Profile</a>
+                 </li>
+                <!-- INFORMATION -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Information
+                    </a>
+                    <ul class="dropdown-menu shadow">
+                        <li><a class="dropdown-item" href="Personal_Information.aspx">Personal Information</a></li>
+                        <li><a class="dropdown-item" href="Official_Information.aspx">Official Information</a></li>
+                        <li><a class="dropdown-item" href="Emergency_Contact_Information.aspx">Emergency Contact Information</a></li>
+                        <li><a class="dropdown-item" href="AcademicInformation.aspx">Academic Information</a></li>
+                    </ul>
+                </li>
+
+                <!-- SERVICE HISTORY -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Service History
+                    </a>
+                    <ul class="dropdown-menu shadow">
+                        <li><a class="dropdown-item" href="Previous_Service">Previous Service History</a></li>
+                        <li><a class="dropdown-item" href="UIU_Service.aspx">UIU Service History</a></li>
+                    </ul>
+                </li>
+
+                <!-- PUBLICATIONS -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Publications
+                    </a>
+                    <ul class="dropdown-menu shadow">
+                        <li><a class="dropdown-item" href="Publication_Journal.aspx">Journal</a></li>
+                        <li><a class="dropdown-item" href="Publication_Conference.aspx">Conference</a></li>
+                        <li><a class="dropdown-item" href="Book.aspx">Book</a></li>
+                        <li><a class="dropdown-item" href="Book_Chapter.aspx">Book Chapter</a></li>
+                        <li><a class="dropdown-item" href="Research_project.aspx">Research Projects</a></li>
+                    </ul>
+                </li>
+                 <li class="nav-item">
+                             <a class="nav-link fw-semibold" href="Default.aspx">Basic Setup</a>
+                     </li>
+                 <li class="nav-item">
+                             <a class="nav-link fw-semibold" href="Default.aspx">FPMS</a>
+                </li>  
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="#">Leave Management</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link fw-semibold" href="#">Reports</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- ===== PAGE CONTENT ===== -->
+    <div class="container-fluid p-4">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </div>
+            <!-- ===== FOOTER ===== -->
+        <footer class="mt-4 border-top">
+     <div class="container-fluid py-3 text-center small text-muted">
+        © 2013 – 2026  
+        <strong>United International University</strong> ·  
+        Powered by Edusoft Consultants Ltd.  
+        All rights reserved.
+        </div>
+</footer>
+
+
+</form>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

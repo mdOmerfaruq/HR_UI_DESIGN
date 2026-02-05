@@ -1,21 +1,271 @@
-﻿/* Wrapping element */
-/* Set some basic padding to keep content from hitting the edges */
-.body-content {
-    margin-top: 15px;
-    padding-left: 15px;
-    padding-right: 15px;
+﻿/* =========================
+   UIU NAVBAR IMPROVEMENTS
+   ========================= */
+
+.uiu-navbar {
+    background-color: #f36f21; /* UIU orange */
 }
 
-/* Set widths on the form inputs since otherwise they're 100% wide */
-input,
-select,
-textarea {
-    max-width: 280px;
-}
-
-/* Responsive: Portrait tablets and up */
-@media screen and (min-width: 768px) {
-    .body-content {
-        padding: 0;
+    .uiu-navbar .navbar-nav .nav-link {
+        color: #ffffff !important;
+        font-weight: 600;
+        font-size: 15px;
+        padding: 12px 16px;
+        letter-spacing: 0.4px;
+        white-space: nowrap;
     }
+
+    /* Hover & Active */
+    .uiu-navbar .nav-link:hover,
+    .uiu-navbar .nav-link:focus {
+        background-color: rgba(0, 0, 0, 0.15);
+        border-radius: 4px;
+    }
+
+    /* Dropdown arrow visibility */
+    .uiu-navbar .dropdown-toggle::after {
+        margin-left: 6px;
+        border-top-color: #ffffff;
+    }
+
+    /* Dropdown menu */
+    .uiu-navbar .dropdown-menu {
+        border-radius: 6px;
+        border: none;
+    }
+
+    .uiu-navbar .dropdown-item {
+        font-weight: 500;
+    }
+
+        .uiu-navbar .dropdown-item:hover {
+            background-color: #f36f21;
+            color: #ffffff;
+        }
+/* UIU PRIMARY BUTTON */
+.btn-uiu {
+    background-color: #f36f21 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
 }
+
+    .btn-uiu:hover {
+        background-color: #d85f1c !important;
+        color: #ffffff !important;
+        transform: translateY(-1px);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-uiu:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    }
+
+/* site.css */
+:root {
+    --uiu-orange: #f68b1f;
+    --uiu-dark: #333;
+}
+
+.btn-uiu {
+    background-color: var(--uiu-orange);
+    color: #fff;
+    font-weight: 600;
+}
+
+    .btn-uiu:hover {
+        background-color: #e07c16;
+        color: #fff;
+    }
+
+.section-title {
+    border-left: 4px solid var(--uiu-orange);
+    padding-left: 10px;
+    font-weight: 600;
+}
+:root {
+    --uiu-orange: #f68b1f;
+}
+
+.section-title {
+    border-left: 4px solid var(--uiu-orange);
+    padding-left: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.btn-uiu {
+    background-color: var(--uiu-orange);
+    color: #fff;
+    border: none;
+}
+
+    .btn-uiu:hover {
+        background-color: #e67912;
+        color: #fff;
+    }
+.table th {
+    white-space: nowrap;
+}
+
+.table td {
+    font-size: 14px;
+}
+.section-header {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    padding-left: 10px;
+    border-left: 4px solid #f36f21;
+}
+
+.bg-uiu {
+    background-color: #f36f21 !important;
+}
+.text-uiu {
+    color: #f36f21;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #f36f21, #ff9f45);
+    color: white;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+.section-title {
+    border-left: 4px solid #f36f21;
+    padding-left: 12px;
+    font-weight: 600;
+}
+
+.pub-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.pub-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.btn-uiu {
+    background-color: #f36f21;
+    color: white;
+}
+
+    .btn-uiu:hover {
+        background-color: #e05e14;
+    }
+
+.btn-outline-uiu {
+    border: 1px solid #f36f21;
+    color: #f36f21;
+}
+
+    .btn-outline-uiu:hover {
+        background-color: #f36f21;
+        color: white;
+    }
+.project-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #555;
+}
+
+.project-year {
+    font-size: 13px;
+    color: #999;
+}
+.project-card {
+    border-left: 5px solid #f68b1f;
+    transition: 0.3s;
+    background: white;
+}
+
+    .project-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+.btn-outline-uiu {
+    border-color: #f68b1f;
+    color: #f68b1f;
+}
+
+    .btn-outline-uiu:hover {
+        background: #f68b1f;
+        color: white;
+    }
+.btn-save-uiu {
+    background: linear-gradient(135deg, #f68b1f, #ff9f45);
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+.text-uiu {
+    color: #f68b1f;
+}
+
+.btn-uiu {
+    background: #f68b1f;
+    color: white;
+    border: none;
+}
+
+    .btn-uiu:hover {
+        background: #e57c0c;
+        color: white;
+    }
+
+.section-title {
+    font-weight: 600;
+    color: #333;
+}
+.text-uiu {
+    color: #f68b1f;
+}
+
+.table-uiu {
+    background: #f68b1f;
+    color: white;
+}
+
+.btn-uiu {
+    background: #f68b1f;
+    color: white;
+    border: none;
+}
+
+    .btn-uiu:hover {
+        background: #d97413;
+        color: white;
+    }
+
+.section-title {
+    font-weight: 600;
+    border-left: 5px solid #f68b1f;
+    padding-left: 10px;
+}
+
+
+
+
